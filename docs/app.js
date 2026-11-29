@@ -541,8 +541,8 @@ function calcular() {
 
 function dibujarKpis() {
   const c = C;
-  let notaMult = `${c.etiquetaInd} ${estado.eleccion === AMBOS ? "por temporada " : ""}frente a la mediana de las `
-    + `4 temporadas normales (${num(c.med, c.decInd)}).`;
+  let notaMult = `${c.etiquetaInd} ${estado.eleccion === AMBOS ? "por temporada " : ""}frente a la línea base `
+    + `(${num(c.med, c.decInd)}): la mediana de las 4 temporadas normales.`;
   if (c.med === 0) notaMult = "Sin daño en las temporadas normales de referencia: no se puede comparar.";
   const reinc = [...c.conDestruccion].filter((u) => c.setReinc.has(u)).length;
   $("kpis").innerHTML = [
@@ -941,12 +941,12 @@ function dibujarHallazgos() {
 
   $("p-hallazgos").innerHTML = `
     <article class="hallazgo">
-      <h3>1. Un Niño costero destruye entre 3 y 4 veces más puentes que una temporada de lluvias normal</h3>
-      <div class="tabla-caja" tabindex="0" role="region" aria-label="Comparación con una temporada normal"><table>
+      <h3>1. Un Niño costero destruye entre 3 y 4 veces más puentes que la línea base</h3>
+      <div class="tabla-caja" tabindex="0" role="region" aria-label="Comparación con la línea base"><table>
         <thead><tr><th>Temporada (diciembre a mayo)</th><th class="n">Puentes destruidos</th>
           <th class="n">Km de carretera destruidos</th><th class="n">Distritos con destrucción vial</th></tr></thead>
         <tbody>
-          <tr><td>Mediana de las 4 temporadas normales</td><td class="n">${num(med.puentes_destruidos, 1)}</td>
+          <tr><td>Línea base (mediana de las 4 temporadas normales)</td><td class="n">${num(med.puentes_destruidos, 1)}</td>
             <td class="n">${num(med.carretera_destruida_km)}</td><td class="n">${num(med.distritos_con_destruccion)}</td></tr>
           <tr><td>2016-17 · Niño Costero 2017</td><td class="n">${celda(f17, "puentes_destruidos")}</td>
             <td class="n">${celda(f17, "carretera_destruida_km")}</td><td class="n">${celda(f17, "distritos_con_destruccion")}</td></tr>
