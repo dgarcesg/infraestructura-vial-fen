@@ -1,4 +1,4 @@
-# Infraestructura vial afectada por los Niños Costeros
+# Infraestructura vial afectada por los Niños costeros
 
 *[English version below](#road-infrastructure-affected-by-coastal-el-niño-events)*
 
@@ -7,33 +7,33 @@
 
 ## 1. Tema y pregunta de investigación
 
-**Pregunta:** ¿Cuánta infraestructura vial destruyeron los Fenómenos El Niño Costero de 2017 y 2023, dónde se concentró el daño y qué distritos la perdieron en ambos eventos?
+**Pregunta:** ¿Cuánta infraestructura vial destruyeron los Niños costeros de 2017 y 2023, dónde se concentró el daño y qué distritos la perdieron en ambos eventos?
 
 | | |
 |---|---|
 | **Cobertura geográfica** | Perú, a nivel distrital. 1884 distritos con registros en el Sistema de Información Nacional para la Respuesta y Rehabilitación (SINPAD) del Instituto Nacional de Defensa Civil (INDECI)|
-| **Cobertura temporal** | De enero de 2016 a mayo de 2024. El foco son las temporadas de lluvias **2016-17** y **2022-23** (de diciembre a mayo). El corte en mayo de 2024 cierra la temporada 2023-24, la última con Fenómeno El Niño Costero cuyos efectos ya están registrados |
+| **Cobertura temporal** | De enero de 2016 a mayo de 2024. El foco son las temporadas de lluvias **2016-17** y **2022-23** (de diciembre a mayo). El corte en mayo de 2024 cierra la temporada 2023-24, la última con Niño costero cuyos efectos ya están registrados |
 | **Variables** | Puentes destruidos y afectados; km de carretera destruidos y afectados; km de camino rural destruidos y afectados |
-| **Peligros incluidos** | Lluvias, huaicos y deslizamientos, e inundaciones, peligros climáticos asociados al Fenómeno El Niño costero |
+| **Peligros incluidos** | Lluvias, huaicos y deslizamientos, e inundaciones, peligros climáticos asociados al Niño costero |
 
 ## 2. Descripción del proyecto
 
 El producto es un **dashboard interactivo** ([dgarcesg.github.io/infraestructura-vial-fen](https://dgarcesg.github.io/infraestructura-vial-fen/)), una página estática hecha con HTML, JavaScript y Plotly que corre en el navegador, sin servidor. 
 
-El dashboard muestra 4 indicadores clave, calculados en base a los registros de emergencias y daños del SINPAD del INDECI: 
+El dashboard muestra 4 indicadores clave, calculados a partir de los registros de emergencias y daños del SINPAD del INDECI: 
 
 - Puentes destruidos. 
-- Cuántas veces el daño supera al de una temporada normal, es decir, una temporada de lluvias (de diciembre a mayo) sin ningún mes de Fenómeno El Niño Costero. La comparación se hace contra la línea base: la mediana de las 4 temporadas normales del periodo.
+- Cuántas veces el daño supera al de una temporada normal, es decir, una temporada de lluvias (de diciembre a mayo) sin ningún mes de Niño costero. La comparación se hace contra la línea base: la mediana de las 4 temporadas normales del periodo.
 - Km de carretera destruidos.
 - Distritos con destrucción vial. 
 
-Asimismo, el dashboard incluye un mapa distrital del daño y de la reincidencia, elaborado en base a los límites distritales del Instituto Geográfico Nacional (IGN). 
+Asimismo, el dashboard incluye un mapa distrital del daño y de la reincidencia, elaborado con base en los límites distritales del Instituto Geográfico Nacional (IGN). 
 
 Por otra parte, se incluye una comparación de cada temporada con la línea base, así como un seguimiento del daño mes a mes junto al calentamiento del mar, medido con el Índice Costero El Niño (ICEN) del Instituto Geofísico del Perú (IGP); y se incluyen rankings por departamento y una lista de distritos reincidentes. 
 
 El filtrado es por temporada, indicador, departamento y distrito. Se permite descargar los datos filtrados. 
 
-La pestaña **Emergencia 2026** lista los 1,380 distritos que la Presidencia del Consejo de Ministros declaró en estado de emergencia el 2 de noviembre de 2026 mediante Decreto Supremo Nº 149-2026-PCM, por peligro inminente ante intensas precipitaciones pluviales asociadas al Fenómeno El Niño Costero 2026-2027. Además, muestra cuántos de los distritos que sufrieron daños o destrucción de vías en cada Fenómeno El Niño Costero en 2017 y 2023 están en esa lista.
+La pestaña **Emergencia 2026** lista los 1380 distritos que la Presidencia del Consejo de Ministros declaró en estado de emergencia el 2 de noviembre de 2026 mediante Decreto Supremo Nº 149-2026-PCM, por peligro inminente ante intensas precipitaciones pluviales «asociadas al Fenómeno El Niño 2026-2027». Además, muestra cuántos de los distritos que sufrieron daños o destrucción de vías en los Niños costeros de 2017 y 2023 están en esa lista.
 
 ## 3. Fuentes de datos y metodología
 
@@ -48,8 +48,8 @@ El registro completo de cada archivo (procedencia, fecha, licencia, tamaño y SH
 
 **Fechas oficiales de los dos eventos** (lista de eventos del IGP basada en el ICEN, criterio ENFEN 2024):
 
-- **Niño Costero 2017:** enero a abril de 2017, magnitud moderada.
-- **Niño Costero 2023:** marzo de 2023 a febrero de 2024, magnitud fuerte.
+- **Niño costero 2017:** enero a abril de 2017, magnitud moderada.
+- **Niño costero 2023:** marzo de 2023 a febrero de 2024, magnitud fuerte.
 
 El ICEN es el índice oficial con el que el ENFEN, la comisión multisectorial del Estado que vigila El Niño, mide el calentamiento del mar frente a la costa peruana. Es el promedio de 3 meses de la anomalía de temperatura del mar en la región Niño 1+2.
 
@@ -77,6 +77,8 @@ El ICEN es el índice oficial con el que el ENFEN, la comisión multisectorial d
    - `nino_costero_mes`: el mes cae dentro de un evento oficial.
    - `temporada_con_nino`: al menos un mes de la temporada cae en un evento.
 
+   El evento de 2023 duró de marzo de 2023 a febrero de 2024, así que abarca dos temporadas. Se mide con la 2022-23 porque ahí cayó la mayor parte de su daño: de marzo a mayo de 2023 se destruyeron 492 puentes, frente a 124 entre diciembre de 2023 y febrero de 2024. De junio a noviembre de 2023, fuera de la temporada de lluvias, casi no hubo daño vial.
+
    El detalle por temporada está en [`temporadas.csv`](datos/procesados/temporadas.csv). La temporada 2015-16 queda incompleta porque empieza en enero de 2016.
 9. **Salida.** [`emergencias_viales.csv`](datos/procesados/emergencias_viales.csv) reúne los **10 817 registros** de peligros climáticos con algún daño vial. Los conteos de cada paso están en [`resumen_procesamiento.json`](datos/procesados/resumen_procesamiento.json).
 
@@ -93,13 +95,13 @@ Las salidas están en `datos/tablas/`: `por_temporada.csv`, `por_temporada_pelig
 
 ## 4. Hallazgos principales
 
-**1. Un Niño costero destruye entre 3 y 4 veces más puentes que la línea base.**
+**1. Los Niños costeros de 2017 y 2023 destruyeron 2,8 y 3,7 veces más puentes que la línea base.**
 
 | Temporada (diciembre a mayo) | Puentes destruidos | Km de carretera destruidos | Distritos con destrucción vial |
 |---|---:|---:|---:|
 | Línea base (mediana de las 4 temporadas normales) | 175,5 | 180 | 192 |
-| **2016-17 · Niño Costero 2017** | **498 (2,8×)** | 3308 (18×) | 603 (3,1×) |
-| **2022-23 · Niño Costero 2023** | **650 (3,7×)** | 1656 (9×) | 572 (3,0×) |
+| **2016-17 · Niño costero 2017** | **498 (2,8×)** | 3308 (18×) | 603 (3,1×) |
+| **2022-23 · Niño costero 2023** | **650 (3,7×)** | 1656 (9×) | 572 (3,0×) |
 
 **2. El daño en carreteras se concentra en la costa norte, pero el daño en puentes no.**
 - Tumbes, Piura, Lambayeque y La Libertad suman el **43 % (2017) y el 64 % (2023) de los km de vía destruidos**, pero solo el **28 % y el 31 % de los puentes destruidos**.
@@ -112,7 +114,7 @@ Las salidas están en `datos/tablas/`: `por_temporada.csv`, `por_temporada_pelig
 - La lista completa está en [`datos/tablas/reincidentes.csv`](datos/tablas/reincidentes.csv).
 
 **4. Cada Niño golpeó de forma distinta.**
-- El de 2017 destruyó tres veces más km de vía que el de 2023: 5608 km frente a 1885.
+- El de 2017 destruyó el doble de km de carretera que el de 2023 (3308 frente a 1656) y casi el triple de km de vía si se suman los caminos rurales (5608 frente a 1885), aunque esta última cifra debe leerse con cautela (ver [Limitaciones](#5-limitaciones)).
 - El de 2023 destruyó más puentes: 650 frente a 498.
 - En ambos, la mayor parte del daño se registró como «lluvia intensa»: 337 de 498 puentes en 2017 (68 %) y 532 de 650 en 2023 (82 %).
 
@@ -206,7 +208,7 @@ In addition, it compares each season with the baseline and tracks damage month b
 
 Data can be filtered by season, indicator, department and district, and the filtered data can be downloaded.
 
-The **Emergencia 2026** (Emergency 2026) tab lists the 1,380 districts that the Presidency of the Council of Ministers declared in a state of emergency on November 2, 2026, through Supreme Decree No. 149-2026-PCM, due to imminent danger from heavy rainfall associated with the 2026-2027 Coastal El Niño. It also shows how many of the districts that suffered road damage or destruction in each Coastal El Niño, in 2017 and 2023, are on that list.
+The **Emergencia 2026** (Emergency 2026) tab lists the 1,380 districts that the Presidency of the Council of Ministers declared in a state of emergency on November 2, 2026, through Supreme Decree No. 149-2026-PCM, due to imminent danger from heavy rainfall "associated with the 2026-2027 El Niño Phenomenon" (*Fenómeno El Niño 2026-2027*). It also shows how many of the districts that suffered road damage or destruction in each Coastal El Niño, in 2017 and 2023, are on that list.
 
 ## 3. Data sources and methodology
 
@@ -250,6 +252,8 @@ The ICEN is the official index that ENFEN, the multisectoral government commissi
    - `nino_costero_mes`: the month falls within an official event.
    - `temporada_con_nino`: at least one month of the season falls within an event.
 
+   The 2023 event lasted from March 2023 to February 2024, so it spans two seasons. It is measured with 2022-23 because that is where most of its damage fell: 492 bridges were destroyed from March to May 2023, compared with 124 between December 2023 and February 2024. From June to November 2023, outside the rainy season, there was almost no road damage.
+
    The season-by-season detail is in [`temporadas.csv`](datos/procesados/temporadas.csv). The 2015-16 season is incomplete because it starts in January 2016.
 9. **Output.** [`emergencias_viales.csv`](datos/procesados/emergencias_viales.csv) brings together the **10,817 records** of climate hazards with some road damage. The counts for each step are in [`resumen_procesamiento.json`](datos/procesados/resumen_procesamiento.json).
 
@@ -266,7 +270,7 @@ The outputs are in `datos/tablas/`: `por_temporada.csv`, `por_temporada_peligro.
 
 ## 4. Main findings
 
-**1. A Coastal Niño destroys 3 to 4 times more bridges than the baseline.**
+**1. The 2017 and 2023 Coastal Niños destroyed 2.8 and 3.7 times more bridges than the baseline.**
 
 | Season (December to May) | Bridges destroyed | Km of highway destroyed | Districts with road destruction |
 |---|---:|---:|---:|
@@ -285,7 +289,7 @@ The outputs are in `datos/tablas/`: `por_temporada.csv`, `por_temporada_peligro.
 - The full list is in [`datos/tablas/reincidentes.csv`](datos/tablas/reincidentes.csv).
 
 **4. Each Niño hit differently.**
-- The 2017 event destroyed three times more km of roadway than the 2023 event: 5,608 km versus 1,885.
+- The 2017 event destroyed twice as many km of highway as the 2023 event (3,308 versus 1,656), and almost three times as many km of roadway once rural roads are added (5,608 versus 1,885), although the latter figure should be read with caution (see [Limitations](#5-limitations)).
 - The 2023 event destroyed more bridges: 650 versus 498.
 - In both, most of the damage was recorded as "lluvia intensa" (heavy rain): 337 of 498 bridges in 2017 (68%) and 532 of 650 in 2023 (82%).
 

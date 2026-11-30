@@ -26,7 +26,7 @@
   },
   "temporadas_foco": {
     "2016-17": {
-      "nombre": "Niño Costero 2017",
+      "nombre": "Niño costero 2017",
       "puentes_destruidos": 498.0,
       "puentes_afectados": 951.0,
       "carretera_destruida_km": 3308.05,
@@ -54,7 +54,7 @@
       "pct_top10_distritos_km_via_destruidos": 21.3
     },
     "2022-23": {
-      "nombre": "Niño Costero 2023",
+      "nombre": "Niño costero 2023",
       "puentes_destruidos": 650.0,
       "puentes_afectados": 1142.0,
       "carretera_destruida_km": 1656.19,

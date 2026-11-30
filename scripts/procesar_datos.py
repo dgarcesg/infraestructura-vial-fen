@@ -1,7 +1,7 @@
 """Limpieza y unificación.
 
 Lee el CSV 2003-2025 del SINPAD, se queda con los registros de enero de 2016 a
-mayo de 2024 (cierre de la temporada de lluvias del Niño Costero 2023), limpia
+mayo de 2024 (cierre de la temporada de lluvias del Niño costero 2023), limpia
 los registros, normaliza los peligros, marca
 las temporadas de lluvias y los meses de El Niño costero, cruza el UBIGEO con los
 límites distritales del IGN y guarda en datos/procesados/:
@@ -101,7 +101,7 @@ GRUPOS = {
 }
 
 # Las dos temporadas de lluvias del foco del análisis.
-TEMPORADAS_FOCO = {"2016-17": "Niño Costero 2017", "2022-23": "Niño Costero 2023"}
+TEMPORADAS_FOCO = {"2016-17": "Niño costero 2017", "2022-23": "Niño costero 2023"}
 
 # Revisión manual de valores extremos (ver revision_extremos.csv). Solo se
 # anulan valores inverosímiles; el resto del registro se conserva.

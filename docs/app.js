@@ -1,4 +1,4 @@
-/* Infraestructura vial destruida por los Niños Costeros.
+/* Infraestructura vial destruida por los Niños costeros.
 
    Página estática: lee docs/datos/ y hace los filtros, las sumas y los gráficos en el navegador, sin servidor. */
 "use strict";
@@ -16,8 +16,8 @@ const COSTA_NORTE_COLOR = "#2b2a27";
 
 // Tipo de temporada: [etiqueta en la leyenda, color de la barra]
 const TIPOS = {
-  "Niño Costero 2017": ["Niño Costero 2017", COLOR_2017],
-  "Niño Costero 2023": ["Niño Costero 2023", COLOR_2023],
+  "Niño costero 2017": ["Niño costero 2017", COLOR_2017],
+  "Niño costero 2023": ["Niño costero 2023", COLOR_2023],
   "Otra con Niño costero": ["Otra temporada con meses de Niño costero", "#6f6c64"],
   "Normal": ["Temporada normal (línea base)", "#a8a498"],
 };
@@ -194,7 +194,7 @@ function totalesPorTemporada(distritos, departamento, indicador) {
 function etiquetaTemporada(f) {
   if (f.foco) return `${f.temporada} · ${f.foco}`;
   if (f.tipo === "Normal") return `${f.temporada} · normal`;
-  if (f.temporada === "2023-24") return `${f.temporada} · final del Niño Costero 2023`;
+  if (f.temporada === "2023-24") return `${f.temporada} · final del Niño costero 2023`;
   return `${f.temporada} · Niño costero ${f.magnitud_nino.toLowerCase()}`;
 }
 
@@ -411,7 +411,7 @@ function figuraRanking(id, tabla, indicador, departamentoSel, colorResto, alto =
 function figuraTopReincidentes(id, top, indicador) {
   const [etiqueta, , dec] = INDICADORES[indicador];
   const filas = [...top].reverse();
-  const data = [["2016-17", "Niño Costero 2017", COLOR_2017], ["2022-23", "Niño Costero 2023", COLOR_2023]]
+  const data = [["2016-17", "Niño costero 2017", COLOR_2017], ["2022-23", "Niño costero 2023", COLOR_2023]]
     .map(([temporada, nombre, color]) => ({
       type: "bar", orientation: "h", x: filas.map((f) => f[temporada]), y: filas.map((f) => f.etiqueta), name: nombre,
       marker: {color, line: {color: FONDO, width: 1.5}},
@@ -941,16 +941,17 @@ function dibujarHallazgos() {
 
   $("p-hallazgos").innerHTML = `
     <article class="hallazgo">
-      <h3>1. Un Niño costero destruye entre 3 y 4 veces más puentes que la línea base</h3>
+      <h3>1. Los Niños costeros de 2017 y 2023 destruyeron ${num(f17.puentes_destruidos / med.puentes_destruidos, 1)}
+        y ${num(f23.puentes_destruidos / med.puentes_destruidos, 1)} veces más puentes que la línea base</h3>
       <div class="tabla-caja" tabindex="0" role="region" aria-label="Comparación con la línea base"><table>
         <thead><tr><th>Temporada (diciembre a mayo)</th><th class="n">Puentes destruidos</th>
           <th class="n">Km de carretera destruidos</th><th class="n">Distritos con destrucción vial</th></tr></thead>
         <tbody>
           <tr><td>Línea base (mediana de las 4 temporadas normales)</td><td class="n">${num(med.puentes_destruidos, 1)}</td>
             <td class="n">${num(med.carretera_destruida_km)}</td><td class="n">${num(med.distritos_con_destruccion)}</td></tr>
-          <tr><td>2016-17 · Niño Costero 2017</td><td class="n">${celda(f17, "puentes_destruidos")}</td>
+          <tr><td>2016-17 · Niño costero 2017</td><td class="n">${celda(f17, "puentes_destruidos")}</td>
             <td class="n">${celda(f17, "carretera_destruida_km")}</td><td class="n">${celda(f17, "distritos_con_destruccion")}</td></tr>
-          <tr><td>2022-23 · Niño Costero 2023</td><td class="n">${celda(f23, "puentes_destruidos")}</td>
+          <tr><td>2022-23 · Niño costero 2023</td><td class="n">${celda(f23, "puentes_destruidos")}</td>
             <td class="n">${celda(f23, "carretera_destruida_km")}</td><td class="n">${celda(f23, "distritos_con_destruccion")}</td></tr>
         </tbody>
       </table></div>
@@ -984,8 +985,10 @@ function dibujarHallazgos() {
     <article class="hallazgo">
       <h3>4. Cada Niño golpeó de forma distinta</h3>
       <ul>
-        <li>El de 2017 destruyó tres veces más km de vía que el de 2023: <strong>${num(f17.km_via_destruidos)} km</strong> frente a
-          ${num(f23.km_via_destruidos)}.</li>
+        <li>El de 2017 destruyó el doble de km de carretera que el de 2023: <strong>${num(f17.carretera_destruida_km)} km</strong>
+          frente a ${num(f23.carretera_destruida_km)}. Si se suman los caminos rurales, casi el triple de km de vía
+          (${num(f17.km_via_destruidos)} frente a ${num(f23.km_via_destruidos)}), aunque esta última cifra debe leerse con
+          cautela: el camino rural puede mezclar km y metros.</li>
         <li>El de 2023 destruyó más puentes: <strong>${num(f23.puentes_destruidos)}</strong> frente a ${num(f17.puentes_destruidos)}.</li>
         <li>En ambos, la mayor parte del daño se registró como «lluvia intensa»: ${num(lluvias["2016-17"])} de
           ${num(f17.puentes_destruidos)} puentes en 2017 (${num(lluvias["2016-17"] / f17.puentes_destruidos * 100)} %) y
