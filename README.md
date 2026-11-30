@@ -129,12 +129,7 @@ Las salidas están en `datos/tablas/`: `por_temporada.csv`, `por_temporada_pelig
 - **Valores extremos.** Se excluyó un registro inverosímil (Candarave, 2024). Los demás extremos se conservaron tras revisarlos.
 - **Periodo cerrado en mayo de 2024.** Los eventos posteriores no están incluidos.
 
-## 6. Enlaces
-
-- Dashboard: https://dgarcesg.github.io/infraestructura-vial-fen/
-- Publicación de LinkedIn: https://www.linkedin.com/feed/update/urn:li:activity:7522884339085516800/
-
-## 7. Cómo reproducir
+## 6. Cómo reproducir
 
 ```bash
 pip install -r requirements.txt
@@ -153,7 +148,7 @@ python scripts/preparar_pagina.py    # copia las tablas de datos/tablas/ a docs/
 python -m http.server 8000 --directory docs    # y abre http://localhost:8000
 ```
 
-## 8. Uso de inteligencia artificial
+## 7. Uso de inteligencia artificial
 
 **Claude Code (Anthropic)** me ayudó a escribir los scripts de obtención, procesamiento y análisis, y el dashboard. Yo tomé las decisiones de alcance: el periodo, la línea base y qué afirmaciones incluir. También revisé las cifras contra los datos.
 
@@ -307,12 +302,7 @@ The outputs are in `datos/tablas/`: `por_temporada.csv`, `por_temporada_peligro.
 - **Extreme values.** One implausible record was excluded (Candarave, 2024). The other extreme values were kept after review.
 - **Period closed in May 2024.** Later events are not included.
 
-## 6. Links
-
-- Dashboard: https://dgarcesg.github.io/infraestructura-vial-fen/
-- LinkedIn post: https://www.linkedin.com/feed/update/urn:li:activity:7522884339085516800/
-
-## 7. How to reproduce
+## 6. How to reproduce
 
 ```bash
 pip install -r requirements.txt
@@ -331,7 +321,7 @@ python scripts/preparar_pagina.py    # copies the tables from datos/tablas/ to d
 python -m http.server 8000 --directory docs    # then open http://localhost:8000
 ```
 
-## 8. Use of artificial intelligence
+## 7. Use of artificial intelligence
 
 **Claude Code (Anthropic)** helped me write the data acquisition, processing and analysis scripts, and the dashboard. I made the scope decisions: the period, the baseline and which claims to include. I also checked the figures against the data.
 
